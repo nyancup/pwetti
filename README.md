@@ -11,7 +11,7 @@
 </p>
 
  <p align="center">
-${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}ノ   ⠀⠀they}}$ ${\textsf{\color{#FFE0FE}   ⠀⠀ノ   ⠀⠀kittyㅤ⠀⠀}}$
+${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}ノ   ⠀⠀they}}$ ${\textsf{\color{#FFE0FE}   ⠀⠀ノ   ⠀⠀kittyㅤ⠀⠀⠀}}$
  </p>
 
 <p align="center">
