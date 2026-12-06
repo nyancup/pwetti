@@ -7,5 +7,5 @@
 </p>
 
  <p align="center">
-${\textsf{\color{#F2CFEC}⠀⠀𓎟𓎟⠀⠀  ⠀he   ⠀⠀}}$ ${\textsf{\color{#E7BEDE}/  ⠀ ⠀they}}$ ${\textsf{\color{#D9ADD4}  ⠀ ⠀/   ⠀⠀kittyㅤ⠀⠀}}$ <img src="IMG-1847.gif">۫ ׅ
+${\textsf{\color{#FFFBFF}⠀⠀𓎟𓎟⠀⠀  ⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}/  ⠀ ⠀they}}$ ${\textsf{\color{#FFE0FE}  ⠀ ⠀/   ⠀⠀kittyㅤ⠀⠀}}$ <img src="IMG-1847.gif">۫ ׅ
  </p>
