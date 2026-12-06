@@ -18,4 +18,4 @@ ${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}�
 ${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 
 <p align="center">
-${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#CBE3FF}pro⠀⠀.}}$ ${\textsf{\color{#AE98EE}⠀⠀com⠀⠀.}}$⠀⠀multishipper⠀⠀n⠀⠀profic
+${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#A7B9F5}pro⠀⠀.}}$ ${\textsf{\color{#AE98EE}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#DFFFFF}⠀⠀multishipper}}$⠀⠀n⠀⠀profic
