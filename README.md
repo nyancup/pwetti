@@ -28,6 +28,6 @@ ${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#A7B9F5}pro⠀⠀
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://pawfecttt.straw.page">
     <img src="Sans titre 347_20261205225733.png" width="150">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </a>
 </p>
