@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
- ⠀⠀⠀ ⠀ ${\textsf{\color{#FFE0FE}♡⠀⠀⠀⠀⠀⠀⠀kitty⠀⠀⠀}}$ ${\textsf{\color{#FFF5FE}or}}$ ${\textsf{\color{#FFF1FF}⠀⠀⠀cupㅤ⠀⠀⠀ㅤ𓏼⠀⠀⠀⠀⠀⠀}}$
+ ⠀⠀⠀ ⠀ ${\textsf{\color{#FFE0FE}⠀♡⠀⠀⠀⠀⠀kitty⠀⠀⠀}}$ ${\textsf{\color{#FFF5FE}or}}$ ${\textsf{\color{#FFF1FF}⠀⠀⠀cupㅤ⠀⠀⠀ㅤ𓏼⠀⠀⠀⠀⠀⠀}}$
 </p>
 
  <p align="center">
