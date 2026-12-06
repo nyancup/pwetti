@@ -20,6 +20,9 @@ ${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 <p align="center">
 ${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#A7B9F5}pro⠀⠀.}}$ ${\textsf{\color{#A7B9F5}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#A79FF0}⠀⠀multiship}}$ ${\textsf{\color{#9B8CDE}⠀⠀.⠀⠀profic}}$
 
+<p align="center">
+${\textsf{\color{#DFFFFF}sign⠀⠀ata}}$ ${\textsf{\color{#A7B9F5}⠀⠀or}}$ ${\textsf{\color{#A7B9F5}⠀⠀strawpage}}$
+
 <p align=center>
   <a href="https://pawfecttt.straw.page">
     <img src="Sans titre 347_20261205230215.png" width="150">
