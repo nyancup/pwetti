@@ -15,4 +15,4 @@ ${\textsf{\color{#FFFBFF}𓎢𓎡⠀⠀⠀ ִ ⠀⠀⠀he   ⠀⠀}}$ ${\textsf{
  </p>
 
 <p align="center">
-${\textsf{\color{#FFFBFF}ׅꕀ⏝⏝⏝⏝⏝⏝⏝⏝ׅꕀ}}$
+${\textsf{\color{#FFFBFF}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝}}$
