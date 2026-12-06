@@ -18,7 +18,7 @@ ${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}�
 ${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 
 <p align="center">
-${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#BAF9FF}pro⠀⠀.}}$ ${\textsf{\color{#A7B9F5}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#72D2F2}⠀⠀multiship}}$ ${\textsf{\color{#9B8CDE}⠀⠀.⠀⠀profic}}$
+${\textsf{\color{#DFFFFF}dark⠀⠀.⠀⠀}}$ ${\textsf{\color{#BAF9FF}pro⠀⠀.}}$ ${\textsf{\color{#A7DAF5}⠀⠀com⠀⠀.}}$ ${\textsf{\color{#72D2F2}⠀⠀multiship}}$ ${\textsf{\color{#9B8CDE}⠀⠀.⠀⠀profic}}$
 
 <p align="center">
 ${\textsf{\color{#FFE9FF}sign⠀⠀ata}}$ ${\textsf{\color{#F5B9F1}⠀⠀or}}$ ${\textsf{\color{#8876C6}⠀⠀strawpage}}$
