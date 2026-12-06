@@ -18,4 +18,4 @@ ${\textsf{\color{#FFFBFF} ⠀⠀⠀⠀he   ⠀⠀}}$ ${\textsf{\color{#FFF1FF}�
 ${\textsf{\color{#6E649D}⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝⏝ }}$
 
 <p align="center">
-${\textsf{\color{#6E649D}dark⠀⠀.⠀⠀pro⠀⠀.⠀⠀com⠀⠀.⠀⠀multishipper⠀n⠀profic}}$
+${\textsf{\color{#6E649D}dark⠀⠀.⠀⠀pro⠀⠀.⠀⠀com⠀⠀.⠀⠀multishipper⠀⠀n⠀⠀profic}}$
